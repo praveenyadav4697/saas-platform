@@ -1,0 +1,55 @@
+# ---- env & secrets ----
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+secrets/
+*.pem
+*.key
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+backend/venv/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/htmlcov/
+backend/.coverage
+backend/dist/
+backend/build/
+backend/*.egg-info/
+
+# ---- node ----
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+frontend/build/
+*.tsbuildinfo
+.next/
+
+# ---- storage (artifacts, uploads) ----
+storage/
+backend/storage/
+data/
+postgres-data/
+ollama-data/
+redis-data/
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- logs ----
+*.log
+logs/
